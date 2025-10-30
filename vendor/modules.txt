@@ -1,12 +1,14 @@
-# github.com/checkpoint-restore/go-criu/v7 v7.2.0
-## explicit; go 1.20
+# github.com/checkpoint-restore/go-criu/v7 v7.2.1-0.20250606160457-5d78d817d554
+## explicit; go 1.23.0
 github.com/checkpoint-restore/go-criu/v7/crit
 github.com/checkpoint-restore/go-criu/v7/crit/images/bpfmap-data
 github.com/checkpoint-restore/go-criu/v7/crit/images/bpfmap-file
 github.com/checkpoint-restore/go-criu/v7/crit/images/core-aarch64
 github.com/checkpoint-restore/go-criu/v7/crit/images/core-arm
+github.com/checkpoint-restore/go-criu/v7/crit/images/core-loongarch64
 github.com/checkpoint-restore/go-criu/v7/crit/images/core-mips
 github.com/checkpoint-restore/go-criu/v7/crit/images/core-ppc64
+github.com/checkpoint-restore/go-criu/v7/crit/images/core-riscv64
 github.com/checkpoint-restore/go-criu/v7/crit/images/core-s390
 github.com/checkpoint-restore/go-criu/v7/crit/images/core-x86
 github.com/checkpoint-restore/go-criu/v7/crit/images/creds
@@ -32,6 +34,7 @@ github.com/checkpoint-restore/go-criu/v7/crit/images/ns
 github.com/checkpoint-restore/go-criu/v7/crit/images/opts
 github.com/checkpoint-restore/go-criu/v7/crit/images/packet-sock
 github.com/checkpoint-restore/go-criu/v7/crit/images/pagemap
+github.com/checkpoint-restore/go-criu/v7/crit/images/pidfd
 github.com/checkpoint-restore/go-criu/v7/crit/images/pipe
 github.com/checkpoint-restore/go-criu/v7/crit/images/pipe-data
 github.com/checkpoint-restore/go-criu/v7/crit/images/pstree
